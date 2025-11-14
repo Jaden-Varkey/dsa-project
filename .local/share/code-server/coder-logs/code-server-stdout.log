@@ -1,0 +1,45 @@
+[2025-11-12T00:40:58.863Z] info  code-server 4.91.1 1962f48b7f71772dc2c060dbaa5a6b4c0792a549
+[2025-11-12T00:40:58.864Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2025-11-12T00:40:58.881Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2025-11-12T00:40:58.881Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2025-11-12T00:40:58.881Z] info    - Authentication is disabled
+[2025-11-12T00:40:58.881Z] info    - Not serving HTTPS
+[2025-11-12T00:40:58.881Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[00:40:59] 
+
+
+
+
+[00:40:59] Extension host agent started.
+[00:40:59] Started initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+[00:40:59] Completed initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+[00:41:04] [172.16.0.1][db923c60][ManagementConnection] New connection established.
+[00:41:07] [172.16.0.1][e49a4f6d][ExtensionHostConnection] New connection established.
+[00:41:07] [172.16.0.1][e49a4f6d][ExtensionHostConnection] <67> Launched Extension Host Process.
+[01:47:20] [172.16.0.1][db923c60][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[01:47:20] [172.16.0.1][e49a4f6d][ExtensionHostConnection] <67> Extension Host Process exited with code: 0, signal: null.
+[2025-11-14T04:54:03.129Z] info  code-server 4.91.1 1962f48b7f71772dc2c060dbaa5a6b4c0792a549
+[2025-11-14T04:54:03.130Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2025-11-14T04:54:03.152Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2025-11-14T04:54:03.152Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2025-11-14T04:54:03.152Z] info    - Authentication is disabled
+[2025-11-14T04:54:03.152Z] info    - Not serving HTTPS
+[2025-11-14T04:54:03.152Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[04:54:03] 
+
+
+
+
+[04:54:03] Extension host agent started.
+[04:54:05] [172.16.0.1][1729347e][ManagementConnection] New connection established.
+[04:54:06] [172.16.0.1][3ea84f77][ExtensionHostConnection] New connection established.
+[04:54:06] [172.16.0.1][3ea84f77][ExtensionHostConnection] <79> Launched Extension Host Process.
+[06:16:21] [172.16.0.1][1729347e][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+[06:50:39] [172.16.0.1][1729347e][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+[06:50:39] [172.16.0.1][3ea84f77][ExtensionHostConnection] The client has reconnected.
+[06:50:40] [172.16.0.1][1729347e][ManagementConnection] The client has reconnected.
+[07:21:34] [172.16.0.1][1729347e][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[07:21:34] [172.16.0.1][3ea84f77][ExtensionHostConnection] <79> Extension Host Process exited with code: 0, signal: null.
+[07:21:37] [172.16.0.1][9d63a2f4][ManagementConnection] New connection established.
+[07:21:38] [172.16.0.1][ce5165b9][ExtensionHostConnection] New connection established.
+[07:21:38] [172.16.0.1][ce5165b9][ExtensionHostConnection] <13570> Launched Extension Host Process.

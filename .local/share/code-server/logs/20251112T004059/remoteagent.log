@@ -1,0 +1,18 @@
+2025-11-12 00:40:59.396 [info] 
+
+
+
+
+2025-11-12 00:40:59.416 [info] Extension host agent started.
+2025-11-12 00:40:59.434 [info] Started initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2025-11-12 00:40:59.447 [info] Completed initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2025-11-12 00:41:04.649 [info] [172.16.0.1][db923c60][ManagementConnection] New connection established.
+2025-11-12 00:41:06.677 [warning] [csharp]: Couldn't find message for key configuration.dotnet.unitTests.runSettingsPath.markdownDescription.
+2025-11-12 00:41:06.699 [warning] [csharp]: Couldn't find message for key configuration.dotnet.unitTests.runSettingsPath.markdownDescription.
+2025-11-12 00:41:07.058 [info] [172.16.0.1][e49a4f6d][ExtensionHostConnection] New connection established.
+2025-11-12 00:41:07.103 [info] [172.16.0.1][e49a4f6d][ExtensionHostConnection] <67> Launched Extension Host Process.
+2025-11-12 00:41:09.815 [warning] [csharp]: Couldn't find message for key configuration.dotnet.unitTests.runSettingsPath.markdownDescription.
+2025-11-12 00:41:31.152 [warning] [csharp]: Couldn't find message for key configuration.dotnet.unitTests.runSettingsPath.markdownDescription.
+2025-11-12 00:43:47.479 [warning] [csharp]: Couldn't find message for key configuration.dotnet.unitTests.runSettingsPath.markdownDescription.
+2025-11-12 01:47:20.437 [info] [172.16.0.1][db923c60][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-12 01:47:20.488 [info] [172.16.0.1][e49a4f6d][ExtensionHostConnection] <67> Extension Host Process exited with code: 0, signal: null.

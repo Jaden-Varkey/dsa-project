@@ -1,0 +1,166 @@
+2025-11-14 04:54:07.784 [info] Extension host with pid 79 started
+2025-11-14 04:54:07.793 [info] Lock '/voc/work/.local/share/code-server/User/workspaceStorage/-39e9f01b/vscode.lock': Lock acquired.
+2025-11-14 04:54:07.931 [info] ExtensionService#_doActivateExtension formulahendry.auto-close-tag, startup: true, activationEvent: '*'
+2025-11-14 04:54:07.932 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-11-14 04:54:07.935 [info] ExtensionService#_doActivateExtension synedra.auto-run-command, startup: true, activationEvent: '*'
+2025-11-14 04:54:08.018 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-11-14 04:54:08.018 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-14 04:54:08.203 [info] Eager extensions activated
+2025-11-14 04:54:08.203 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2025-11-14 04:54:08.207 [info] ExtensionService#_doActivateExtension cweijan.vscode-database-client2, startup: false, activationEvent: 'onStartupFinished'
+2025-11-14 04:54:08.207 [info] ExtensionService#_doActivateExtension dbaeumer.vscode-eslint, startup: false, activationEvent: 'onStartupFinished'
+2025-11-14 04:54:08.210 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-14 04:54:08.210 [info] ExtensionService#_doActivateExtension ecmel.vscode-html-css, startup: false, activationEvent: 'onStartupFinished'
+2025-11-14 04:54:08.210 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-14 04:54:08.212 [info] ExtensionService#_doActivateExtension ms-dotnettools.vscode-dotnet-runtime, startup: false, activationEvent: 'onStartupFinished'
+2025-11-14 04:54:09.836 [error] Error: Extension dbclient-jdbc not found!
+	at r.upgradeJDBC (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/cweijan.vscode-database-client2-7.5.7/out/extension.js:160520:13)
+	at r.initTreeView (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/cweijan.vscode-database-client2-7.5.7/out/extension.js:171076:8)
+	at r.init (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/cweijan.vscode-database-client2-7.5.7/out/extension.js:171069:77)
+	at gcr (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/cweijan.vscode-database-client2-7.5.7/out/extension.js:172013:10)
+	at K.kb (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:14349)
+	at K.jb (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:14063)
+	at /usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:12033
+	at async l.n (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:144:6374)
+	at async l.m (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:144:6337)
+	at async l (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:144:5794)
+2025-11-14 04:54:17.054 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-14 04:54:17.087 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:cpp'
+2025-11-14 05:25:21.832 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-14 05:25:21.833 [error] {"a":true,"b":null}
+2025-11-14 05:25:26.149 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-14 05:25:26.149 [error] {"a":true,"b":null}
+2025-11-14 05:25:27.166 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-14 05:25:27.166 [error] {"a":true,"b":null}
+2025-11-14 05:26:58.921 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-14 05:26:58.921 [error] {"a":true,"b":null}
+2025-11-14 05:27:51.839 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-14 05:27:51.840 [error] {"a":true,"b":null}
+2025-11-14 05:27:51.846 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-14 05:27:51.846 [error] {"a":true,"b":null}
+2025-11-14 05:34:25.011 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-14 05:34:25.012 [error] {"a":true,"b":null}
+2025-11-14 05:34:37.191 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-14 05:34:37.191 [error] {"a":true,"b":null}
+2025-11-14 05:38:23.419 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-14 05:38:23.420 [error] {"a":true,"b":null}
+2025-11-14 05:38:33.188 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-14 05:38:33.188 [error] {"a":true,"b":null}
+2025-11-14 06:56:14.485 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-14 06:56:14.486 [error] {"a":true,"b":null}
+2025-11-14 07:02:57.918 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-14 07:02:57.919 [error] {"a":true,"b":null}
+2025-11-14 07:07:16.540 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-14 07:07:16.541 [error] {"a":true,"b":null}
+2025-11-14 07:17:58.019 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-14 07:20:17.727 [error] Error: No such branch: master.
+	at F.getBranch (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:935457)
+	at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+	at async T.retryRun (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:1028191)
+	at async T.run (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:1027795)
+	at async T.getBranch (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:1016176)
+	at async T.getBranchBase (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:1016462)
+	at async t.GitHistoryProvider.resolveHEADMergeBase (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:945925)
+	at async t.GitHistoryProvider.onDidRunGitStatus (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:940157)
+2025-11-14 07:20:17.790 [error] Error: No such branch: master.
+	at F.getBranch (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:935457)
+	at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+	at async T.retryRun (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:1028191)
+	at async T.run (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:1027795)
+	at async T.getBranch (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:1016176)
+	at async T.getBranchBase (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:1016462)
+	at async t.GitHistoryProvider.resolveHEADMergeBase (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:945925)
+	at async t.GitHistoryProvider.onDidRunGitStatus (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:940157)
+2025-11-14 07:21:34.392 [info] Extension host terminating: received terminate message from renderer
+2025-11-14 07:21:34.393 [info] Lock '/voc/work/.local/share/code-server/User/workspaceStorage/-39e9f01b/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2025-11-14 07:21:34.417 [error] Canceled: Canceled
+	at new k (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:144:34987)
+	at E.U (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:151:6001)
+	at M.<computed>.L.charCodeAt.A.CharCode.DollarSign.M.<computed> (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:151:3076)
+	at E.g (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:154:207442)
+	at E.executeCommand (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:154:206866)
+	at N.registerCommand.description (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:154:206176)
+	at E.h (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:154:207981)
+	at E.g (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:154:206966)
+	at E.executeCommand (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:154:206866)
+	at Object.executeCommand (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:164:23018)
+	at n.O [as value] (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:949496)
+	at s.B (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:740)
+	at s.C (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:810)
+	at s.fire (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:1026)
+	at Object.p [as dispose] (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:968700)
+	at /usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:974738
+	at Array.forEach (<anonymous>)
+	at f.dispose (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:974724)
+	at s.<anonymous> (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:152:4814)
+	at s.dispose (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:152:4949)
+	at s.<anonymous> (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:951753)
+	at s.dispose (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:152:4949)
+	at g (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:30:750)
+	at $.eb (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:10809)
+	at /usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:8656
+	at Array.map (<anonymous>)
+	at $ (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:8644)
+	at $.terminate (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:8918)
+	at g.terminate (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:164:1513)
+	at s (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:177:10642)
+	at n.value (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:177:8609)
+	at s.B (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:740)
+	at s.fire (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:957)
+	at o.fire (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:97:14518)
+	at d.z (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:97:17634)
+	at n.value (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:97:17008)
+	at s.B (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:740)
+	at s.fire (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:957)
+	at m.acceptChunk (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:97:12264)
+	at n.value (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:97:11534)
+	at s.B (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:740)
+	at s.fire (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:957)
+	at o.z (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:174:21428) setContext undefined
+2025-11-14 07:21:34.418 [error] Canceled: Canceled
+	at new k (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:144:34987)
+	at E.U (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:151:6001)
+	at M.<computed>.L.charCodeAt.A.CharCode.DollarSign.M.<computed> (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:151:3076)
+	at E.g (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:154:207442)
+	at E.executeCommand (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:154:206866)
+	at N.registerCommand.description (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:154:206176)
+	at E.h (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:154:207981)
+	at E.g (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:154:206966)
+	at E.executeCommand (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:154:206866)
+	at Object.executeCommand (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:164:23018)
+	at set hasGitHubRepositories [as hasGitHubRepositories] (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/github/dist/extension.js:2:322969)
+	at /usr/local/lib/code-server-4.91.1/lib/vscode/extensions/github/dist/extension.js:2:323928
+	at n.value (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:1055238)
+	at s.B (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:740)
+	at s.C (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:810)
+	at s.fire (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:1026)
+	at Object.p [as dispose] (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:968700)
+	at /usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:974738
+	at Array.forEach (<anonymous>)
+	at f.dispose (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:974724)
+	at s.<anonymous> (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:152:4814)
+	at s.dispose (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:152:4949)
+	at s.<anonymous> (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/git/dist/main.js:2:951753)
+	at s.dispose (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:152:4949)
+	at g (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:30:750)
+	at $.eb (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:10809)
+	at /usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:8656
+	at Array.map (<anonymous>)
+	at $ (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:8644)
+	at $.terminate (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:8918)
+	at g.terminate (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:164:1513)
+	at s (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:177:10642)
+	at n.value (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:177:8609)
+	at s.B (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:740)
+	at s.fire (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:957)
+	at o.fire (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:97:14518)
+	at d.z (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:97:17634)
+	at n.value (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:97:17008)
+	at s.B (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:740)
+	at s.fire (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:957)
+	at m.acceptChunk (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:97:12264)
+	at n.value (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:97:11534)
+	at s.B (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:740)
+	at s.fire (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:83:957)
+	at o.z (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:174:21428) setContext undefined
+2025-11-14 07:21:34.418 [info] Extension host with pid 79 exiting with code 0

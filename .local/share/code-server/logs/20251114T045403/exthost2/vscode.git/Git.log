@@ -1,0 +1,47 @@
+2025-11-14 07:21:40.194 [info] Log level: Info
+2025-11-14 07:21:40.194 [info] Validating found git in: "git"
+2025-11-14 07:21:40.194 [info] Using git "2.25.1" from "git"
+2025-11-14 07:21:40.194 [info] > git rev-parse --show-toplevel [7ms]
+2025-11-14 07:21:40.194 [info] > git rev-parse --git-dir --git-common-dir [6ms]
+2025-11-14 07:21:40.194 [info] Open repository: /voc/work
+2025-11-14 07:21:40.194 [info] No remotes found in the git config file.
+2025-11-14 07:21:40.194 [info] > git config --get commit.template [7ms]
+2025-11-14 07:21:40.194 [info] > git rev-parse --show-toplevel [6ms]
+2025-11-14 07:21:40.194 [info] > git rev-parse --show-toplevel [9ms]
+2025-11-14 07:21:40.194 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [15ms]
+2025-11-14 07:21:40.194 [warning] No such branch: master.
+2025-11-14 07:21:40.194 [info] > git rev-parse --show-toplevel [7ms]
+2025-11-14 07:21:40.197 [info] > git rev-parse --show-toplevel [9ms]
+2025-11-14 07:21:40.205 [info] > git rev-parse --show-toplevel [7ms]
+2025-11-14 07:21:40.217 [info] > git rev-parse --show-toplevel [9ms]
+2025-11-14 07:21:40.225 [info] > git rev-parse --show-toplevel [7ms]
+2025-11-14 07:21:40.233 [info] > git rev-parse --show-toplevel [7ms]
+2025-11-14 07:21:40.239 [info] > git status -z -uall [70ms]
+2025-11-14 07:21:40.278 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [36ms]
+2025-11-14 07:21:40.278 [warning] No such branch: master.
+2025-11-14 07:21:40.279 [info] > git rev-parse --show-toplevel [45ms]
+2025-11-14 07:21:40.760 [info] No remotes found in the git config file.
+2025-11-14 07:21:40.760 [info] > git rev-parse --show-toplevel [477ms]
+2025-11-14 07:21:40.763 [info] > git config --get commit.template [485ms]
+2025-11-14 07:21:40.771 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2025-11-14 07:21:40.771 [warning] No such branch: master.
+2025-11-14 07:21:40.779 [info] > git check-ignore -v -z --stdin [21ms]
+2025-11-14 07:21:40.780 [info] > git rev-parse --show-toplevel [15ms]
+2025-11-14 07:21:40.792 [info] > git rev-parse --show-toplevel [11ms]
+2025-11-14 07:21:40.837 [info] > git status -z -uall [59ms]
+2025-11-14 07:21:40.882 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [43ms]
+2025-11-14 07:21:40.882 [warning] No such branch: master.
+2025-11-14 07:21:40.897 [info] > git ls-files --stage -- /voc/work/sample/input/firewall_test1.txt [11ms]
+2025-11-14 07:21:40.906 [info] > git show --textconv :sample/input/firewall_test1.txt [22ms]
+2025-11-14 07:21:40.911 [info] > git cat-file -s 2f0a52f5bd12e8026600722a7b56532ec22c32f9 [12ms]
+2025-11-14 07:21:43.108 [info] > git check-ignore -v -z --stdin [11ms]
+2025-11-14 07:21:45.851 [info] > git show --textconv :.git/COMMIT_EDITMSG [13ms]
+2025-11-14 07:21:45.851 [info] > git ls-files --stage -- /voc/work/.git/COMMIT_EDITMSG [11ms]
+2025-11-14 07:21:46.021 [info] > git check-ignore -v -z --stdin [11ms]
+2025-11-14 07:21:46.670 [info] > git ls-files --stage -- /voc/work/.git/COMMIT_EDITMSG [10ms]
+2025-11-14 07:21:46.747 [info] > git show --textconv :.git/COMMIT_EDITMSG [10ms]
+2025-11-14 07:21:53.663 [info] > git check-ignore -v -z --stdin [10ms]
+2025-11-14 07:21:59.115 [info] > git show --textconv :.git/COMMIT_EDITMSG [11ms]
+2025-11-14 07:21:59.118 [info] > git ls-files --stage -- /voc/work/.git/COMMIT_EDITMSG [12ms]
+2025-11-14 07:22:03.804 [info] > git check-ignore -v -z --stdin [25ms]
+2025-11-14 07:22:09.142 [info] > git check-ignore -v -z --stdin [12ms]

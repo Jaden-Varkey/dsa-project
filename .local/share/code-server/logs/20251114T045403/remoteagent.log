@@ -1,0 +1,26 @@
+2025-11-14 04:54:03.636 [info] 
+
+
+
+
+2025-11-14 04:54:03.643 [info] Extension host agent started.
+2025-11-14 04:54:05.656 [info] [172.16.0.1][1729347e][ManagementConnection] New connection established.
+2025-11-14 04:54:06.591 [warning] [csharp]: Couldn't find message for key configuration.dotnet.unitTests.runSettingsPath.markdownDescription.
+2025-11-14 04:54:06.783 [warning] [csharp]: Couldn't find message for key configuration.dotnet.unitTests.runSettingsPath.markdownDescription.
+2025-11-14 04:54:06.788 [info] [172.16.0.1][3ea84f77][ExtensionHostConnection] New connection established.
+2025-11-14 04:54:06.799 [info] [172.16.0.1][3ea84f77][ExtensionHostConnection] <79> Launched Extension Host Process.
+2025-11-14 04:54:12.093 [warning] [csharp]: Couldn't find message for key configuration.dotnet.unitTests.runSettingsPath.markdownDescription.
+2025-11-14 04:54:21.108 [warning] [csharp]: Couldn't find message for key configuration.dotnet.unitTests.runSettingsPath.markdownDescription.
+2025-11-14 06:16:21.975 [info] [172.16.0.1][1729347e][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-11-14 06:50:39.852 [info] [172.16.0.1][1729347e][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-11-14 06:50:39.853 [info] [172.16.0.1][3ea84f77][ExtensionHostConnection] The client has reconnected.
+2025-11-14 06:50:40.162 [info] [172.16.0.1][1729347e][ManagementConnection] The client has reconnected.
+2025-11-14 07:21:34.392 [info] [172.16.0.1][1729347e][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-14 07:21:34.438 [info] [172.16.0.1][3ea84f77][ExtensionHostConnection] <79> Extension Host Process exited with code: 0, signal: null.
+2025-11-14 07:21:37.870 [info] [172.16.0.1][9d63a2f4][ManagementConnection] New connection established.
+2025-11-14 07:21:38.759 [warning] [csharp]: Couldn't find message for key configuration.dotnet.unitTests.runSettingsPath.markdownDescription.
+2025-11-14 07:21:38.959 [info] [172.16.0.1][ce5165b9][ExtensionHostConnection] New connection established.
+2025-11-14 07:21:38.962 [info] [172.16.0.1][ce5165b9][ExtensionHostConnection] <13570> Launched Extension Host Process.
+2025-11-14 07:21:39.694 [warning] [csharp]: Couldn't find message for key configuration.dotnet.unitTests.runSettingsPath.markdownDescription.
+2025-11-14 07:21:45.303 [warning] [csharp]: Couldn't find message for key configuration.dotnet.unitTests.runSettingsPath.markdownDescription.
+2025-11-14 07:21:56.328 [warning] [csharp]: Couldn't find message for key configuration.dotnet.unitTests.runSettingsPath.markdownDescription.

@@ -1,0 +1,48 @@
+2025-11-12 00:41:09.309 [info] Extension host with pid 67 started
+2025-11-12 00:41:09.325 [info] Lock '/voc/work/.local/share/code-server/User/workspaceStorage/-30908be4/vscode.lock': Lock acquired.
+2025-11-12 00:41:09.656 [info] ExtensionService#_doActivateExtension formulahendry.auto-close-tag, startup: true, activationEvent: '*'
+2025-11-12 00:41:09.657 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-11-12 00:41:09.657 [info] ExtensionService#_doActivateExtension synedra.auto-run-command, startup: true, activationEvent: '*'
+2025-11-12 00:41:09.793 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-11-12 00:41:09.793 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-12 00:41:10.173 [info] Eager extensions activated
+2025-11-12 00:41:10.173 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2025-11-12 00:41:10.173 [info] ExtensionService#_doActivateExtension cweijan.vscode-database-client2, startup: false, activationEvent: 'onStartupFinished'
+2025-11-12 00:41:10.173 [info] ExtensionService#_doActivateExtension dbaeumer.vscode-eslint, startup: false, activationEvent: 'onStartupFinished'
+2025-11-12 00:41:10.173 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-12 00:41:10.174 [info] ExtensionService#_doActivateExtension ecmel.vscode-html-css, startup: false, activationEvent: 'onStartupFinished'
+2025-11-12 00:41:10.174 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-12 00:41:10.174 [info] ExtensionService#_doActivateExtension ms-dotnettools.vscode-dotnet-runtime, startup: false, activationEvent: 'onStartupFinished'
+2025-11-12 00:41:11.867 [error] Error: Extension dbclient-jdbc not found!
+	at r.upgradeJDBC (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/cweijan.vscode-database-client2-7.5.7/out/extension.js:160520:13)
+	at r.initTreeView (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/cweijan.vscode-database-client2-7.5.7/out/extension.js:171076:8)
+	at r.init (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/cweijan.vscode-database-client2-7.5.7/out/extension.js:171069:77)
+	at gcr (/usr/local/lib/code-server-4.91.1/lib/vscode/extensions/cweijan.vscode-database-client2-7.5.7/out/extension.js:172013:10)
+	at K.kb (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:14349)
+	at K.jb (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:14063)
+	at /usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:160:12033
+	at async l.n (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:144:6374)
+	at async l.m (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:144:6337)
+	at async l (/usr/local/lib/code-server-4.91.1/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:144:5794)
+2025-11-12 00:41:26.703 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-12 00:43:44.095 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:cpp'
+2025-11-12 00:44:30.665 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-12 00:44:30.667 [error] {"a":true,"b":null}
+2025-11-12 00:50:48.321 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-12 00:50:48.323 [error] {"a":true,"b":null}
+2025-11-12 01:03:49.875 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-12 01:03:49.877 [error] {"a":true,"b":null}
+2025-11-12 01:09:30.252 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-12 01:09:30.254 [error] {"a":true,"b":null}
+2025-11-12 01:12:04.846 [warning] llvm-vs-code-extensions.vscode-clangd - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-12 01:12:12.724 [warning] llvm-vs-code-extensions.vscode-clangd - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-12 01:13:52.638 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-12 01:13:52.640 [error] {"a":true,"b":null}
+2025-11-12 01:22:08.132 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-12 01:22:08.133 [error] {"a":true,"b":null}
+2025-11-12 01:23:24.902 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2025-11-12 01:23:24.904 [error] {"a":true,"b":null}
+2025-11-12 01:42:28.202 [warning] llvm-vs-code-extensions.vscode-clangd - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-11-12 01:47:20.435 [info] Extension host terminating: received terminate message from renderer
+2025-11-12 01:47:20.438 [info] Lock '/voc/work/.local/share/code-server/User/workspaceStorage/-30908be4/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2025-11-12 01:47:20.464 [info] Extension host with pid 67 exiting with code 0

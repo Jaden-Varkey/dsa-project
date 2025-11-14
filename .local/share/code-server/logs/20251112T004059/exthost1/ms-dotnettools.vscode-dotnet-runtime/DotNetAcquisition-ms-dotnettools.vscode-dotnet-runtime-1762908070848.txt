@@ -1,0 +1,8 @@
+11/12/2025, 12:41:10 AM DotnetWSLCheckEvent
+Checking if system is WSL. OS: linux
+
+11/12/2025, 12:41:10 AM DotnetWSLOperationOutputEvent
+The output of the WSL check:
+stdout: 
+stderr: 
+status: 1
